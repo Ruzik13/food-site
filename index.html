@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css ">
+        <script src="app.js" defer></script>
+        <title>Food</title>
+    </head>
+    <body>
+        <header class="page-block">
+            <img src="public/icon.svg" class="logo--icon" alt="logo-icon">
+            <button class="burger-btn" aria-label="Открыть меню" aria-expanded="false">
+                <img src="public/menu_burger.svg" class="burger-btn--icon" alt="burger-icon">
+            </button>
+            <nav class="nav">
+                <a class="nav--link" href="#">Countries</a>
+                <a class="nav--link" href="#">Partners</a>
+                <a class="nav--link" href="#">Map</a>
+            </nav>
+        </header>
+        <main>
+            <div class="page-block">
+                <div class="welcome-banner">
+                    <h1>Best Restaurant Near Me</h1>
+                    <span class="description">Discover the top restaurants around the globe for an unforgettable dining experience</span>
+                </div>
+                <form class="search" >
+                    <input class="search--input" id="city" placeholder="City" type="text">
+                    <select class="search--input" id="food-type">
+                        <option value="all">All Food</option>
+                        <option value="european">European Food</option>
+                    </select>
+                    <button>SEARCH</button>
+                </form>
+            </div>
+
+            <div class="page-block">
+                <div class="map">
+                    <h2 class="map--text">Explore Best Restaurant Near Me on map</h2>
+                    <a href="#" class="map--link">
+                        <img src="public/arrow.svg" alt="arrow">
+                    </a>
+                </div>
+            </div>
+
+            <div class="page-block">
+                <div class="ad">
+                    AD
+                </div>
+            </div>
+
+            <div class="page-block">
+                <div class="foods-area">
+                </div>
+            </div>
+
+            <div class="page-block">
+                <h2 class="page-block--heading">Best Restaurant by Country</h2>
+                <div class="countries">
+                    <div class="counties--grid">
+                        <div class="countries--collumn"></div>
+                        <div class="countries--collumn"></div>
+                        <div class="countries--collumn"></div>
+                    </div>
+                    <button class="button__ghost-icon"><img src="public/chevron.svg" alt="chevron">Expand</button>
+                </div>
+            </div>
+
+            <div class="page-block">
+                <h2 class="page-block--heading">Add your restaurant</h2>
+                <form class="contact">
+                    <div>
+                        <div class="contact--input">
+                            <input id="email" name="email" placeholder="" type="text" required>
+                            <label for="email" class="contact--label">Email</label>
+                            <p></p>
+                        </div>
+                        <hr>
+                        <div class="contact--input">
+                            <input id="address" name="address" placeholder="" type="text" required>
+                            <label for="address" class="contact--label">Address</label>
+                            <p></p>
+                        </div>
+                        <hr>                    
+                        <div class="contact--input">
+                            <input id="name" name="name" placeholder="" type="text" required>
+                            <label for="name" class="contact--label">Name of Restaurant</label>
+                            <p></p>
+                        </div>
+                        <hr>         
+                        <div class="contact--input">
+                            <textarea id="about" name="about" placeholder="" type="text"></textarea>
+                            <label for="about" class="contact--label">About your place</label>
+                        </div>               
+                    </div>
+                    <hr class="separator">
+
+                    <div class="checkbox-area">
+                        <div class="contact--checkbox">
+                            <input type="checkbox" id="asian" name="asian" value="asian">
+                            <label for="asian">Asian Food</label>
+                        </div>
+                        <div class="contact--checkbox">
+                            <input type="checkbox" id="european" name="european" value="european">
+                            <label for="european">European food</label>
+                        </div>
+                        <div class="contact--checkbox">
+                            <input type="checkbox" id="mediterranean" name="mediterranean" value="mediterranean">
+                            <label for="mediterranean">Mediterranean food</label>
+                        </div>
+                        <div class="contact--checkbox">
+                            <input type="checkbox" id="latin-amerrican" name="latin-amerrican" value="latin-amerrican">
+                            <label for="latin-amerrican">Latin American food</label>
+                        </div>
+                        <div class="contact--checkbox">
+                            <input type="checkbox" id="middle-eastern" name="middle-eastern" value="middle-eastern">
+                            <label for="middle-eastern">Middle Eastern food</label>
+                        </div>
+                    </div>
+                    <button class="contact--button">ADD</button>
+                </form>
+            </div>
+        </main>
+        <footer>
+            <div class="footer-content">
+                <img src="public/icon.svg" class="logo--icon" alt="logo-icon">
+                <span>© 2022</span>
+            </div>
+            
+        </footer>
+    </body>
+</html>
